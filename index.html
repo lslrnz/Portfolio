@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <title>Lisette Lorenzo | Portfolio</title>
+    
+    
+    <meta name="description" content="Portfolio of Lisette Lorenzo, 3rd-Year IT Student and Web Developer">
+    <meta name="keywords" content="portfolio, web developer, IT student, Django, Cybersecurity">
+    <meta name="author" content="Lisette Lorenzo">
+    
+    
+    <link rel="icon" href="favicon.jpg" type="image/jpg">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.jpg">
+    <link rel="icon" type="image/jpg" sizes="32x32" href="favicon-32x32.jpg">
+    <link rel="icon" type="image/jpg" sizes="16x16" href="favicon-16x16.jpg">
+    <link rel="manifest" href="site.webmanifest"> 
+    <meta name="msapplication-TileColor" content="#2dd4bf"> 
+    <meta name="theme-color" content="#ffffff">
+    
+    
+    <link rel="preload" href="me.jpg" as="image">
+    <link rel="preload" href="styles.css" as="style">
+    <link rel="preload" href="script.js" as="script">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+   
+    <nav>
+        <div class="container nav-container">
+            <div class="logo-container">
+                <img src="logo.jpg" alt="LL Logo" class="logo-img" width="40" height="40">
+                <span class="logo-text">Lisette Lorenzo</span>
+            </div>
+            
+            <div class="nav-right">
+                <button class="hamburger" aria-label="Menu" aria-expanded="false">☰</button>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a> </li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li> 
+                    <button id="theme-toggle" aria-label="Toggle theme" class="theme-toggle">
+                    <span class="dark-icon">🌙</span>
+                    <span class="light-icon">☀️</span>
+                </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+   
+    <header class="hero reveal">
+        <div class="container hero-container">
+            <div class="hero-text">
+                <h1>Hey, I'm Lisette Lorenzo <span class="wave-emoji" role="img" aria-label="waving hand">👋</span></h1>
+                <p class="tagline">3rd-Year IT Student | Web Developer | Cybersecurity Enthusiast</p>
+
+                <p class="hero-bio">
+                    I build web application with Django and Javascript, and I'm looking for an
+                    intership where I can grow as a developer while solving real-world promblems.
+                </p>
+
+                <div class="hero-links">
+                    <a href="https://github.com/lslrnz" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <i class="fab fa-github"></i>GitHub
+                    </a>
+                    <a href="https://www.linkedin.com/in/lisette-lorenzo-1a360a2a4/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BYFczuNlOSxGEXEotmWzYHw%3D%3D" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>LinkedIn
+                    </a>
+                    <a href="resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="Resume">
+                        <i class="fas fa-file-alt"></i>Resume
+                    </a>
+                </div>
+
+                <div class="hero-cta">
+                    <a href="#projects" class="hero-button">Check My Work</a>
+                    <a href="#contact" class="hero-button secondary">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="me.jpg" alt="Lisette Lorenzo Profile Image" width="400" height="400" loading="eager" class="profile-image">
+            </div>
+        </div>
+    </header>
+
+    
+    <section id="about" class="about reveal">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <p>
+                    I'm a 3rd-year Information Technology student at <strong>Cavite State University - Bacoor Campus</strong>.  
+                    Passionate about web development and cybersecurity, I am continuously expanding my technical skills,
+                    exploring new technologies, and building innovative projects that address real-world problems.
+                    I strive to grow as an IT professional while creating meaningful and impactful digital solutions.
+                </p>
+                
+                <div class="about-details">
+                    <div class="education">
+                        <h3>Education</h3>
+                        <p>Cavite State University - Bacoor Campus</p>
+                        <p>Bachelor of Science in Information Technology</p>
+                        <p>2022 - Present</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery">
+                <figure class="gallery-item">
+                    <img src="prog1.webp" alt="Programmer workspace with code on screen" loading="lazy" width="300" height="200">
+                    <figcaption>Coding Environment</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="prog2.webp" alt="Development setup with laptop" loading="lazy" width="300" height="200">
+                    <figcaption>Development Setup</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="prog3.webp" alt="Workspace inspiration" loading="lazy" width="300" height="200">
+                    <figcaption>Workspace Inspiration</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="prog4.webp" alt="Learning session" loading="lazy" width="300" height="200">
+                    <figcaption>Learning Session</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section reveal">
+        <div class="container">
+            <h2>Technical Skills</h2>
+
+            <div class="skills-groups">
+                <div class="skill-group">
+                    <h3>Languages</h3>
+                    <div class="tech-stack">
+                        <div class="tech-item" data-tooltip="HTML5">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="40" height="40">
+                        </div>
+                        <div class="tech-item" data-tooltip="CSS3">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3" width="40" height="40">
+                        </div>
+                        <div class="tech-item" data-tooltip="JavaScript">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40">
+                        </div>
+                        <div class="tech-item" data-tooltip="Python">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="40" height="40">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Frameworks</h3>
+                    <div class="tech-stack">
+                        <div class="tech-item" data-tooltip="Django">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" alt="Django" width="40" height="40" class="invert-dark">
+                        </div>
+                        <div class="tech-item" data-tooltip="Bootstrap">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" width="40" height="40">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Databases</h3>
+                    <div class="tech-stack">
+                        <div class="tech-item" data-tooltip="PostgreSQL">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Tools and Develops</h3>
+                    <div class="tech-stack">
+                        <div class="tech-item" data-tooltip="Git">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" width="40" height="40">
+                        </div>
+                        <div class="tech-item" data-tooltip="GitHub">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" width="40" height="40" class="invert-dark">
+                        </div>
+
+                        <div class="tech-item" data-tooltip="Kiro (AI IDE)">
+                            <i class="fas fa-code" style="font-size:40px;" aria-label="Kiro"></i>
+                        </div>
+                    </div>
+                </div>  
+            </div>
+        </div>
+    </section>
+                    
+    <section id="projects" class="projects reveal">
+        <div class="container">
+            <h2>Academic Projects</h2>
+            <p class="section-subtitle">Here are some projects I've worked on as part of my studies:</p>
+            
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="django">Django</button>
+                <button class="filter-btn" data-filter="html">HTML/CSS/JS</button>
+            </div>
+            
+            <div class="projects-grid">
+                <article class="project-card" data-project-type="django">
+                    <div class="project-header">
+                        <h3>Library Management System <span class="project-emoji" aria-hidden="true">📚</span></h3>
+                        <div class="project-links">
+                            <a href="https://github.com/lslrnz/Library-management-system" class="project-link" aria-label="View code for Library Management System">
+                                <i class="fas fa-code"></i> Code
+                            </a>
+                            <a href="library.mp4" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="Live demo of L&L Fake Nails Shop">
+                                <i class="fas fa-external-link-alt"></i> Demo
+                            </a>
+                        </div>
+                    </div>
+                    <p>A Django-based system that helps libraries efficiently manage books, members, and borrowing records.</p>
+                    <ul class="project-meta">
+                        <li><strong>Problem:</strong>Manual tracking of books and borrowers is slow and error-prone. 
+                        This system centralizes records and borrowing history.</li>
+                        <li><strong>Role:</strong>Group project with Michael Andia and Gerald Azarcon. I built the front-end.</li>
+                    </ul>
+                    <div class="slider">
+                        <button class="prev" onclick="prevSlide(0)" aria-label="Previous image">&#10094;</button>
+                        <div class="slider-track">
+                            <img src="library1.webp" class="slide slide-0 active" alt="Library System Dashboard" loading="lazy">
+                            <img src="library2.webp" class="slide slide-0" alt="Library System Book Management" loading="lazy">
+                            <img src="library3.webp" class="slide slide-0" alt="Library System User Interface" loading="lazy">
+                        </div>
+                        <button class="next" onclick="nextSlide(0)" aria-label="Next image">&#10095;</button>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">Phyton</span>
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">Django</span>
+                    </div>
+                </article>
+                
+                <article class="project-card" data-project-type="django">
+                    <div class="project-header">
+                        <h3>EduMatch System <span class="project-emoji" aria-hidden="true">🎓</span></h3>
+                        <div class="project-links">
+                            <a href="https://github.com/lslrnz/EduMatch-system" 
+                               target="_blank" 
+                               rel="noopener noreferrer" 
+                               class="project-link" 
+                               aria-label="View code for EduMatch System"
+                               data-project="edumatch">
+                                <i class="fas fa-code"></i> Code
+                            </a>
+                            <a href="edumatch.mp4" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="Live demo of L&L Fake Nails Shop">
+                                <i class="fas fa-external-link-alt"></i> Demo
+                            </a>
+                        </div>
+                    </div>
+                    <p>A Django platform designed to connect students with academic commissioners for better educational support.</p>
+                    <ul class="project-meta">
+                        <li><strong>Problem:</strong>Students struggle to find the right academic support.
+                        EduMatch matches them with comissioners based on their needs.</li>
+                        <li><strong>Role:</strong> Group prohect with Michael Andia and Chris Joven Corpuz. I built the front-end.</li>
+                    </ul>
+                    <div class="slider">
+                        <button class="prev" onclick="prevSlide(1)" aria-label="Previous image">&#10094;</button>
+                        <div class="slider-track">
+                            <img src="edumatch1.webp" class="slide slide-1 active" alt="EduMatch System Homepage" loading="lazy">
+                            <img src="edumatch2.webp" class="slide slide-1" alt="EduMatch System Matching Interface" loading="lazy">
+                            <img src="edumatch3.webp" class="slide slide-1" alt="EduMatch System User Dashboard" loading="lazy">
+                        </div>
+                        <button class="next" onclick="nextSlide(1)" aria-label="Next image">&#10095;</button>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">Django</span>
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">Bootstrap</span>
+                    </div>
+                </article>
+
+                <article class="project-card" data-project-type="html">
+                    <div class="project-header">
+                        <h3>L&L Fake Nails Shop <span class="project-emoji" aria-hidden="true">💅</span></h3>
+                        <div class="project-links">
+                            <a href="https://github.com/lslrnz/lnl-nails-shop" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View code for L&L Fake Nails Shop">
+                                <i class="fas fa-code"></i> Code
+                            </a>
+                            <a href="nails.mp4" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="Live demo of L&L Fake Nails Shop">
+                                <i class="fas fa-external-link-alt"></i> Demo
+                            </a>
+                        </div>
+                    </div>
+                    <p>A responsive online shop landing page for a fake nails business, with a homepage banner, navigation bar, and user registration form.</p>
+                    <ul class="project-meta">
+                        <li><strong>Problem:</strong> Small nail businesses need an online storefront where customers can browse products and register an account.</li>
+                        <li><strong>My Role:</strong> Group project with Louise Gabrielle Quioyo. I built the home page, contact us  and registration form.</li>
+                    </ul>
+                    <div class="slider">
+                        <button class="prev" onclick="prevSlide(2)" aria-label="Previous image">&#10094;</button>
+                        <div class="slider-track">
+                            <img src="l&l1.png" class="slide slide-2 active" alt="L&L Homepage with fake nails collection banner" loading="lazy">
+                            <img src="l&l2.png" class="slide slide-2" alt="L&L Registration form" loading="lazy">
+                        </div>
+                        <button class="next" onclick="nextSlide(2)" aria-label="Next image">&#10095;</button>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="experience" class="experience reveal">
+        <div class="container">
+            <h2>Experience & Credentials</h2>
+            <p class="section-subtitle">Work experience, coursework, and certifications that shaped my skills.</p>
+
+            <div class="experience-grid">
+                <div class="experience-card">
+                    <h3><i class="fas fa-briefcase"></i> Work Experience</h3>
+                    <ul>
+                        <li><strong>Showroom Staff</strong>, THOR Engineering Services (Sep 2025 - Oct 2026): customer assistance, daily traffic recording, and monthly reports</li>
+                        <li><strong>Cashier</strong>, King of Wings (Dec 2024 - May 2025): cash and GCash transactions, customer service</li>
+                    </ul>
+                </div>
+
+                <div class="experience-card">
+                    <h3><i class="fas fa-book"></i> Relevant Coursework</h3>
+                    <!-- TODO: palitan ng totoong subjects mo -->
+                    <ul>
+                        <li>Web Systems and Technologies</li>
+                        <li>Database Management Systems</li>
+                        <li>Information Assurance and Security</li>
+                        <li>Object-Oriented Programming</li>
+                    </ul>
+                </div>
+
+                <div class="experience-card">
+                    <h3><i class="fas fa-certificate"></i>Webinars</h3>
+                    <ul>
+                        <li>
+                            <strong>Cybersecurity Essentials: Protect Your Data. Secure Your Business</strong>
+                            - MV Consultancy, September 20, 2026
+                            <a href="cybersecurity-essentials.pdf" target="_blank" rel="noopener noreferrer">(View Certificate)</a>
+                        </li>
+                        <li>
+                            <strong>Cybersecurity Awareness in a Digital World</strong>
+                            - MV Consultancy, IT & Digital Skills Webinar Series 6, October 16, 2026
+                            <a href="cybersecurity-awareness.pdf" target="_blank" rel="noopener noreferrer">(View Certificate)</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="contact" class="contact reveal">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p class="section-subtitle">Let's connect! Whether it's for collaborations, projects, or just a chat, feel free to reach out.</p>
+            
+            <div class="contact-methods">
+                <div class="contact-card">
+                    <i class="fas fa-envelope contact-icon"></i>
+                    <h3>Email Me</h3>
+                    <a href="mailto:bc.lisette.lorenzo@cvsu.edu.ph" class="contact-link">bc.lisette.lorenzo@cvsu.edu.ph</a>
+                </div>
+                
+                <div class="contact-card">
+                    <i class="fas fa-map-marker-alt contact-icon"></i>
+                    <h3>Location</h3>
+                    <p>Bacoor, Cavite, Philippines</p>
+                </div>
+                
+                <div class="contact-card">
+                    <i class="fas fa-calendar-alt contact-icon"></i>
+                    <h3>Availability</h3>
+                    <p>Open for internships and freelance projects</p>
+                </div>
+            </div>
+            
+            <form class="contact-form">
+                <div class="form-group">
+                    <input type="text" id="name" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" name="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="contact-button">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <img src="logo.jpg" alt="LL Logo" width="40" height="40">
+                        <span>Lisette Lorenzo</span>
+                    </div>
+                    <p>3rd-Year IT Student passionate about web development, cybersecurity and creating digital solutions.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-social">
+                    <h3>Connect With Me</h3>
+                    <div class="social-icons">
+                        <a href="https://github.com/lslrnz" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/lisette-lorenzo-1a360a2a4/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BYFczuNlOSxGEXEotmWzYHw%3D%3D" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="mailto:bc.lisette.lorenzo@cvsu.edu.ph" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="Resume">
+                            <i class="fas fa-file-alt"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Lisette Lorenzo. All rights reserved.</p>
+                <p>3rd-Year IT Student at Cavite State University - Bacoor Campus</p>
+            </div>
+        </div>
+    </footer>
+
+    
+    <a href="#" class="back-to-top" aria-label="Back to top">↑</a>
+
+    <script src="script.js"></script>
+</body>
+</html>
